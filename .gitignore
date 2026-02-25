@@ -1,0 +1,6 @@
+.gradio
+venv/
+__pycache__/
+*.pyc
+.env
+transcript_storage.json
